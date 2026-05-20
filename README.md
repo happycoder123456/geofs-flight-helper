@@ -13,8 +13,8 @@ A Tampermonkey userscript for GeoFS browser flight simulator that helps with app
 ## Installation
 
 1. Install [Tampermonkey](https://tampermonkey.net/) browser extension
-2. Click "Raw" on the geofs-flight-helper.user.js file in this repo
-3. Or copy the code from `geofs-flight-helper.user.js` and create a new script in Tampermonkey
+2. copy the code from `geofs-flight-helper.user.js` and create a new script in Tampermonkey
+3. Dont forget to save!
 
 ## Usage
 
