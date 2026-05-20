@@ -23,6 +23,7 @@ A Tampermonkey userscript for GeoFS browser flight simulator that helps with app
 - **CRUISE mode**: Shows cruise speed and altitude guidance
 - Select your aircraft from the dropdown to get accurate speed recommendations
 - Wind is automatically detected and adjusts ideal speed
+- ONLY WORKS GOOD WHEN ENVIORMENT IS IN MANUEL CONTROL!!!!!
 
 ## Aircraft Data
 
